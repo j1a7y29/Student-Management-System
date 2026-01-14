@@ -15,3 +15,18 @@ This project is beginner-friendly and demonstrates core Java concepts.
 - Scanner
 
 ## 📂 Project Structure
+Student-Management-System/
+├── src/
+│ └── StudentManagementSystem.java
+├── README.md
+
+
+## 📚 Learning Outcomes
+- Java OOP basics
+- Menu-driven programs
+- Handling user input
+- GitHub project structure
+
+## 👨‍💻 Author
+Ajay Muppalla
+
